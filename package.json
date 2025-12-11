@@ -1,0 +1,16 @@
+{
+  "name": "mod-03-report",
+  "version": "1.0.0",
+  "description": "Generador de Reportes Modulares - MiniProyecto Evaluable",
+  "type": "module",
+  "main": "src/report.js",
+  "scripts": {
+    "report": "node src/report.js"
+  },
+  "keywords": ["reportes", "modular", "nodejs", "javascript"],
+  "author": "Tu Nombre",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
